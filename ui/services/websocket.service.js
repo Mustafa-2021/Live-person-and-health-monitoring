@@ -44,7 +44,7 @@ export class WebSocketService {
     let url;
     if (useMock) {
       // Use mock WebSocket URL (served from same origin as UI)
-      url = buildWsUrl(endpoint, params).replace('localhost:8000', window.location.host);
+      url = buildWsUrl(endpoint, params);
       this.logger.info('Using mock WebSocket server', { url });
     } else {
       // Use real backend WebSocket URL

@@ -439,9 +439,10 @@ class Observatory {
     // Probe sensing server health on same origin, then common ports
     const host = window.location.hostname || 'localhost';
     const candidates = [
-      window.location.origin,                   // same origin (e.g. :3000)
-      `http://${host}:8765`,                     // default WS port
-      `http://${host}:3000`,                     // default HTTP port
+      `http://${host}:3000`,                     // Docker Rust Backend
+      `http://${host}:8000`,                     // Python Backend
+      `http://${host}:8765`,                     // Fallback WS port
+      window.location.origin,                   // same origin
     ];
     // Deduplicate
     const unique = [...new Set(candidates)];
