@@ -56,8 +56,8 @@ export const API_CONFIG = {
       BROADCAST: '/api/v1/stream/broadcast',
       METRICS: '/api/v1/stream/metrics',
       // WebSocket endpoints
-      WS_POSE: '/api/v1/stream/pose',
-      WS_EVENTS: '/api/v1/stream/events'
+      WS_POSE: '/ws/pose',
+      WS_EVENTS: '/ws/events'
     },
     
     // Development (only in dev mode)
